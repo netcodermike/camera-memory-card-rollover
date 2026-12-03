@@ -1,0 +1,45 @@
+{
+  "cards": [
+    {
+      "id": "A",
+      "capacityBytes": 10000,
+      "reserveBytes": 1000
+    },
+    {
+      "id": "B",
+      "capacityBytes": 5000,
+      "reserveBytes": 1000
+    },
+    {
+      "id": "C",
+      "capacityBytes": 14000,
+      "reserveBytes": 1000
+    }
+  ],
+  "shots": [
+    {
+      "id": "Beach wide",
+      "bytes": 6000
+    },
+    {
+      "id": "Wave close",
+      "bytes": 3000
+    },
+    {
+      "id": "Drone pass",
+      "bytes": 8000
+    },
+    {
+      "id": "Oversized burst",
+      "bytes": 20000
+    },
+    {
+      "id": "Board detail",
+      "bytes": 1000
+    },
+    {
+      "id": "Late pan",
+      "bytes": 5000
+    }
+  ]
+}
