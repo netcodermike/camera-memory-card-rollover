@@ -21,3 +21,9 @@ A shot stays on the current card if it fits. Otherwise the planner advances to t
 
 After building, run `python check.py` with Python 3.11 or newer.
 The checks cover the sample, edge cases, and invalid inputs.
+
+## Report field `strandedBytes`
+
+Usable bytes left behind on earlier cards after rolling forward, excluding reserved capacity.
+
+Every JSON object must have unique field names, including nested records.
